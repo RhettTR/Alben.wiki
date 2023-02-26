@@ -34,7 +34,7 @@ The Luau part will consist of templates for maps/counters/cards and their attrib
 
 A sketch of the engine and a module is given below. Note that the module and engine overlap.
 
-
+![engine design](https://github.com/RhettTR/Alben/blob/master/pilot/tests/Engine.jpg)
 
 
 
@@ -52,7 +52,7 @@ It must be possible to have a short loop between changing the script and seeing 
 
 I have made a simple C++ program that does a few interesting things. First it creates a Luau state (or virtual machine). Then it compiles and loads the script of a very simple module. Then it exposes a C function called window() that creates an application window using GTK. Then it starts the execution of the script. Finally it calls a function in the script which in turn calls window() and starts the GUI event loop. 
 
-test.cpp
+[test.cpp](https://github.com/RhettTR/Alben/blob/master/pilot/tests/test.cpp)
 
 
 Compile/link (in my environment):
