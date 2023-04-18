@@ -51,7 +51,7 @@ GtkOverlay, GtkLayout and GtkFixed are containers but a widget can only belong t
 
 I will have to do a bit more research into the possibility of reordering children in a container. The order of drawing depends on the position of the children. 
 
-![screen](https://github.com/RhettTR/Alben/raw/master/pilot/tests/drag-and-drop/screen%20.png)
+![screen](https://github.com/RhettTR/Alben/blob/master/pilot/tests/drag-and-drop/screen.png)
 
 
 ---
